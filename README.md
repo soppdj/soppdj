@@ -4,8 +4,8 @@ I am a Full-Stack & AI Engineer specializing in automating complex business work
 
 📫 You can reach me via:
    - Email: idnsopianto@gmail.com
-   - LinkedIn: www.linkedin.com/in/sopiantodjahar/
-   - Portfolio: sopiantodjahar-portfolio.vercel.app
+   - LinkedIn: https://linkedin.com/in/sopiantodjahar
+   - Portfolio: https://sopiantodjahar-portfolio.vercel.app
 
 <!---
 soppdj is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
